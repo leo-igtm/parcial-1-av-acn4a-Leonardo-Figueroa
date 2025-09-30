@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Optica Silux</string>
+    <string name="agregar">Agregar Producto</string>
+    <string name="limpiar">Limpiar Lista</string>
+    <string name="lista_producto"> Lista de productos</string>
+
+
+
+    <string name="agenda_turnos">Agenda de turnos – Óptica Salud Visual</string>
+    <string name="seleccione_fecha">Seleccione una fecha:</string>
+    <string name="seleccionar">Seleccionar</string>
+    <string name="reservar_turno">Reservar turno</string>
+
+    <string name="turno_text">Turno %1$s</string>
+    <string name="turno_reservado">Turno reservado a las %1$s</string>
+    <string name="lista_productos" />
+</resources>
